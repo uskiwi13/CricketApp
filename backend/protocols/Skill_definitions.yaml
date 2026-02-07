@@ -1,0 +1,8 @@
+class: SkillDefinition
+table: skill_definitions
+fields:
+  id: int?
+  name: String
+  description: String?
+  minValue: int
+  maxValue: int
