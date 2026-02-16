@@ -1,0 +1,7 @@
+class: PlayerSkill
+table: player_skill
+fields:
+  playerId: int
+  skillId: int
+  value1000: int
+  lastUpdated: DateTime?

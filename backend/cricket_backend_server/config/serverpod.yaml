@@ -1,0 +1,11 @@
+# Serverpod configuration
+
+modules:
+  serverpod:
+    protocol: protocol/
+  serverpod_auth:
+    enabled: true
+
+development:
+  logLevel: debug
+

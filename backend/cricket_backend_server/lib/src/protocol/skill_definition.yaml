@@ -1,0 +1,13 @@
+class: SkillDefinition
+table: skill_definition
+fields:
+  skillId: int?
+  skillName: String
+  category: String
+  visibility: String
+  trainable: bool
+  changesWithMatches: bool
+  decaysIfNotTrained: bool
+  permanent: bool
+  displayDivisor: int
+  description: String?

@@ -1,0 +1,8 @@
+class: User
+table: users
+fields:
+  userId: int?
+  username: String
+  email: String
+  passwordHash: String
+  createdAt: DateTime?

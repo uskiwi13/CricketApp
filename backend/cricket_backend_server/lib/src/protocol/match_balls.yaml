@@ -1,0 +1,30 @@
+class: MatchBall
+table: match_balls
+fields:
+  ballId: int?
+  matchId: int
+  inningsNumber: int
+  overNumber: int
+  ballNumber: int
+
+  battingTeamId: int
+  bowlingTeamId: int
+
+  strikerId: int
+  nonStrikerId: int
+  bowlerId: int
+
+  runsBatter: int
+  runsExtras: int
+  extraType: String?
+
+  isWicket: bool
+  wicketType: String?
+  fielderId: int?
+
+  totalRunsAfterBall: int
+  totalWicketsAfterBall: int
+  ballsBowledInInnings: int
+
+  gameTimeSeconds: int
+  commentary: String?

@@ -1,0 +1,10 @@
+modules:
+  serverpod_auth:
+    nickname: auth
+
+entities:
+  - users
+  - teams
+  - players
+  - skill_definitions
+  - player_skills

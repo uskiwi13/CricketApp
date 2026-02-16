@@ -1,0 +1,11 @@
+class: Player
+table: players
+fields:
+  id: int?
+  teamId: int?
+  firstName: String
+  lastName: String
+  age: int
+  battingHand: String
+  bowlingStyle: String
+  createdAt: DateTime

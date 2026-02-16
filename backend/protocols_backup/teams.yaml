@@ -1,0 +1,6 @@
+class: Team
+table: teams
+fields:
+  id: int?
+  name: String
+  createdAt: DateTime

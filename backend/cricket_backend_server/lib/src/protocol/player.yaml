@@ -1,0 +1,11 @@
+class: Player
+table: player
+fields:
+  playerId: int?
+  teamId: int?
+  fullName: String
+  dateOfBirth: DateTime?
+  battingStyle: String?
+  bowlingStyle: String?
+  createdAt: DateTime?
+  updatedAt: DateTime?

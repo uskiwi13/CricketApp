@@ -1,0 +1,7 @@
+class: PlayerSkill
+table: player_skills
+fields:
+  id: int?
+  playerId: int
+  skillId: int
+  value: int

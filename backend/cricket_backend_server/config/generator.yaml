@@ -1,0 +1,7 @@
+type: server
+
+client_package_path: ../cricket_backend_client
+server_test_tools_path: test/integration/test_tools
+
+source-protocol: lib/src/protocol
+source-endpoints: lib/src/endpoints

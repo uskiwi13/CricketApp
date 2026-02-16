@@ -1,0 +1,8 @@
+class: Team
+table: teams
+fields:
+  teamId: int?
+  userId: int?
+  teamName: String
+  location: String?
+  createdAt: DateTime?
